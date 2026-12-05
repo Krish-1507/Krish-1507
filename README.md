@@ -74,7 +74,7 @@ A marketing assistant you talk to in plain language. Ask it for a week of posts 
 NumPy, LlamaIndex, Multi-Agent Systems, REST APIs, Tool-Use, Evals, Prompt, Context and Harness Engineering
 **Dev Tools:** Git, GitHub, VS Code, Vercel, Firebase, Claude Code, Plugin/SDK Architecture, AI Evaluation, Codex, Cursor
 
-I build with Claude Code, Codex, Cursor, Manually (Depends) and then I check their work, which is more or less the point of OpenPitStop.
+I build with Claude Code, Codex, Cursor, sometimes by hand and then I check their work, which is more or less the point of OpenPitStop.
 
 ## Other things
 
