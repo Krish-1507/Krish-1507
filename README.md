@@ -68,12 +68,13 @@ A marketing assistant you talk to in plain language. Ask it for a week of posts 
 
 ## What I work with
 
-**Languages** TypeScript, Python, JavaScript, SQL
-**Web** React, Vite, Node.js, Fastify, FastAPI
-**Agents** MCP, Ollama, multi-provider LLM APIs, tool use, evals
-**Testing and shipping** Playwright, GitHub Actions, Docker
+**Languages:** Python, TypeScript, JavaScript, SQL
+**Frameworks & Libraries:** Node.js, React.js, Flask, Django, LangChain, Streamlit, Model Context Protocol (MCP), A2A
+**AI/ML:** LLMs, Agentic AI, RAG, Embeddings, Graph-Based Memory, Hugging Face Transformers, Ollama, Whisper API, Pandas,
+NumPy, LlamaIndex, Multi-Agent Systems, REST APIs, Tool-Use, Evals, Prompt, Context and Harness Engineering
+**Dev Tools:** Git, GitHub, VS Code, Vercel, Firebase, Claude Code, Plugin/SDK Architecture, AI Evaluation, Codex, Cursor
 
-I build with Claude Code, Codex, Cursor, Manually and then I check their work, which is more or less the point of OpenPitStop.
+I build with Claude Code, Codex, Cursor, Manually (Depends) and then I check their work, which is more or less the point of OpenPitStop.
 
 ## Other things
 
